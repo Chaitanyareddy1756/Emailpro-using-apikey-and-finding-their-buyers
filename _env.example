@@ -1,0 +1,22 @@
+GMAIL_EMAIL=
+GMAIL_APP_PASSWORD=
+SMTP_SERVER=smtp.gmail.com
+SMTP_PORT=587
+
+# Google Places is no longer required.
+GOOGLE_PLACES_API_KEY=
+HUNTER_API_KEY=
+GEMINI_API_KEY=
+
+FLASK_SECRET_KEY=
+SENDER_NAME=
+COMPANY_NAME=
+SENDER_PHONE=
+
+SEARCH_KEYWORD=Singing Bowls
+DAILY_SEND_LIMIT=20
+SEND_DELAY=2
+PRESENTATION_PATH=assets/company_presentation.pdf
+
+# React/Vite frontend origin allowed to call the /api/* endpoints via CORS.
+FRONTEND_ORIGIN=http://localhost:5173
